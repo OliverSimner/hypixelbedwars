@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "bedwarsmod",
+	"version": "${version}",
+	"name": "Bedwars Enhancements",
+	"description": "Adds depth-tested player boxes plus customizable FPS and keystrokes HUD overlays.",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.olive.bedwarsmod.BedwarsMod"
+		],
+		"client": [
+			"com.olive.bedwarsmod.BedwarsModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
